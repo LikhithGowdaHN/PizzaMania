@@ -1,0 +1,21 @@
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# IDEs
+/.idea/
+/.vscode/
+/eclipse/
+/*.iml
+
+# Maven / Gradle
+/target/
+/build/
+/out/
+
+# OS
+.DS_Store
+Thumbs.db
